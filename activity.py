@@ -1,15 +1,15 @@
-import random
-playing = True
-number = str(random.randint(1,10))
+import math 
+f = math.floor(23.56)
+c = math.ceil
 
-print("T will generate a number betweed 1 to 10 and you have to guess the number one digit at a time")
+print(f"Floor value of 23.56: {f}")
+print(f"Ceil value of 23.56: {c}")
 
+print(math.sqrt(4))
 
-while playing:
-    guess = input("Give your best guess:")
-    if number == guess:
-        print(f"You Win! The number was {number}")
-        break
+x = 5
+y = 10
 
-    else:
-        print("Incorrect.Try Again!")
+print(math.copy.sign(x,y))
+
+print(math.gcd(8,24))
